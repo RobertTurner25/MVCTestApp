@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mason\\source\\repos\\MVCTestApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE2937C9-3F9C-41A8-A8AE-2602AFE76A2D}|MVCTestApp\\MVCTestApp.csproj|c:\\users\\mason\\source\\repos\\mvctestapp\\mvctestapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE2937C9-3F9C-41A8-A8AE-2602AFE76A2D}|MVCTestApp\\MVCTestApp.csproj|solutionrelative:mvctestapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE2937C9-3F9C-41A8-A8AE-2602AFE76A2D}|MVCTestApp\\MVCTestApp.csproj|c:\\users\\mason\\source\\repos\\mvctestapp\\mvctestapp\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE2937C9-3F9C-41A8-A8AE-2602AFE76A2D}|MVCTestApp\\MVCTestApp.csproj|solutionrelative:mvctestapp\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE2937C9-3F9C-41A8-A8AE-2602AFE76A2D}|MVCTestApp\\MVCTestApp.csproj|c:\\users\\mason\\source\\repos\\mvctestapp\\mvctestapp\\mvctestapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FE2937C9-3F9C-41A8-A8AE-2602AFE76A2D}|MVCTestApp\\MVCTestApp.csproj|solutionrelative:mvctestapp\\mvctestapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE2937C9-3F9C-41A8-A8AE-2602AFE76A2D}|MVCTestApp\\MVCTestApp.csproj|c:\\users\\mason\\source\\repos\\mvctestapp\\mvctestapp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE2937C9-3F9C-41A8-A8AE-2602AFE76A2D}|MVCTestApp\\MVCTestApp.csproj|solutionrelative:mvctestapp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE2937C9-3F9C-41A8-A8AE-2602AFE76A2D}|MVCTestApp\\MVCTestApp.csproj|c:\\users\\mason\\source\\repos\\mvctestapp\\mvctestapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE2937C9-3F9C-41A8-A8AE-2602AFE76A2D}|MVCTestApp\\MVCTestApp.csproj|solutionrelative:mvctestapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE2937C9-3F9C-41A8-A8AE-2602AFE76A2D}|MVCTestApp\\MVCTestApp.csproj|c:\\users\\mason\\source\\repos\\mvctestapp\\mvctestapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE2937C9-3F9C-41A8-A8AE-2602AFE76A2D}|MVCTestApp\\MVCTestApp.csproj|solutionrelative:mvctestapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE2937C9-3F9C-41A8-A8AE-2602AFE76A2D}|MVCTestApp\\MVCTestApp.csproj|c:\\users\\mason\\source\\repos\\mvctestapp\\mvctestapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE2937C9-3F9C-41A8-A8AE-2602AFE76A2D}|MVCTestApp\\MVCTestApp.csproj|solutionrelative:mvctestapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mason\\source\\repos\\MVCTestApp\\MVCTestApp\\Program.cs",
+              "RelativeDocumentMoniker": "MVCTestApp\\Program.cs",
+              "ToolTip": "C:\\Users\\mason\\source\\repos\\MVCTestApp\\MVCTestApp\\Program.cs",
+              "RelativeToolTip": "MVCTestApp\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T23:54:34.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\mason\\source\\repos\\MVCTestApp\\MVCTestApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVCTestApp\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\mason\\source\\repos\\MVCTestApp\\MVCTestApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MVCTestApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T22:37:30.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\mason\\source\\repos\\MVCTestApp\\MVCTestApp\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "MVCTestApp\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\mason\\source\\repos\\MVCTestApp\\MVCTestApp\\ApplicationDbContext.cs",
+              "RelativeToolTip": "MVCTestApp\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T23:24:48.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MVCTestApp",
+              "DocumentMoniker": "C:\\Users\\mason\\source\\repos\\MVCTestApp\\MVCTestApp\\MVCTestApp.csproj",
+              "RelativeDocumentMoniker": "MVCTestApp\\MVCTestApp.csproj",
+              "ToolTip": "C:\\Users\\mason\\source\\repos\\MVCTestApp\\MVCTestApp\\MVCTestApp.csproj",
+              "RelativeToolTip": "MVCTestApp\\MVCTestApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-27T23:18:53.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\mason\\source\\repos\\MVCTestApp\\MVCTestApp\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "MVCTestApp\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\mason\\source\\repos\\MVCTestApp\\MVCTestApp\\Models\\Product.cs",
+              "RelativeToolTip": "MVCTestApp\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T23:08:35.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\mason\\source\\repos\\MVCTestApp\\MVCTestApp\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "MVCTestApp\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\mason\\source\\repos\\MVCTestApp\\MVCTestApp\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "MVCTestApp\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T23:06:32.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mason\\source\\repos\\MVCTestApp\\MVCTestApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCTestApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mason\\source\\repos\\MVCTestApp\\MVCTestApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MVCTestApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T22:37:48.712Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
